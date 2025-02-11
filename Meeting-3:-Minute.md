@@ -14,6 +14,9 @@
 * For the next week we need to have this initial part of the documenatation finished.
 * Move all the documentation to github-pages
 * We have to talk with Ana and Raquel and get the enough knowlade to deploy the application.
+## Milestones 🚀
+* Architecture Constraints pull request merged.✅
+* Introduction and Goals pull request merged.✅
 
 
 
