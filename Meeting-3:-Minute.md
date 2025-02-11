@@ -1,7 +1,7 @@
 # Meeting 3
 * 📅 11/02/2025
 * 🕒 Start time 12:05
-* 🕒 End time 12:05
+* 🕒 End time 12:54
 ## Participants 🙋
 * Omar Aguirre Rodríguez
 * Sergio Mulet Alonso
