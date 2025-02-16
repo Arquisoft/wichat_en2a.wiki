@@ -10,7 +10,7 @@
 * Ana Pérez Bango
 * Carlos Sampedro
 * Carlos Lavilla Fernández
-(Pablo Roces couldn't attend because of schedule conflicts.)
+* (Pablo Roces couldn't attend because of schedule conflicts.)
 
 ## Points discussed 👩🏼‍💻​
 * Pros and cons of starting fresh/extend old project.
