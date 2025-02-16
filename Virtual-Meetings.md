@@ -1,1 +1,0 @@
-Meetings done outside of the laboratory classes.
