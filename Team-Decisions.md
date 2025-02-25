@@ -1,6 +1,6 @@
 # Base project decisions 🚀​
 * Use template to start project (deprecated). ❌​
-* Use KiWiq and work with it as a base. ​✅​
+* Use Know and Win and work with it as a base. ​✅​
 
 # Virtual Machine Decisions ⌨️​
 * Use a Virtual Machine in Azure. ​✅​
@@ -10,4 +10,4 @@
 
 # Data Base Decisions 🔭​
 * Use MongoDB as a database (deprecated). ❌​
-* We will use PostgreSQL because the KiWiq team used it and we will extend the project. ​✅​
+* We will use PostgreSQL because the Know and Win team used it and we will extend the project. ​✅​
