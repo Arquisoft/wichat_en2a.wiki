@@ -1,7 +1,7 @@
 # Meeting 6
-* 📅 04/02/2025
+* 📅 25/02/2025
 * 🕒 Start time: 11:51
-* 🕒 End time: 12:55
+* 🕒 End time: 13:55
 ## Participants 🙋
 * Omar Aguirre Rodríguez
 * Sergio Mulet Alonso
