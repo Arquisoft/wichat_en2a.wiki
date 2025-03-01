@@ -57,7 +57,27 @@ However, this decision can also provoke some issues:
 * We will need to add more details to our documentation as we need to show the whole image of the system and not just documenting the extensions/changes made while just mentioning the non-changed part of the system.
 
 # Virtual Machine Decisions ⌨️​
-* Use a Virtual Machine in Azure. ​✅​
+## Use a Virtual Machine in Azure to deploy the system ​
+
+**Date**: 04/02/2025 📅 
+
+**Status**: Accepted ✅​
+
+**Context**: To deploy our application we need a machine that will host it. We think that using a cloud provider is better than having a local machine. Also, we have access to $100 for cloud resources as students in Azure ℹ️ 
+
+**Decision**: We will deploy our system in Azure ❗ 
+
+**Consequences**: This decision, according to our context, may have the following benefits:
+* We had a class dedicated to this, so it will be easier to do than preparing the deployment in another way.
+* We can use the free credit provided for students, so it will be "free" (up to $100 in cloud resources).
+* Setting up a virtual machine in the cloud may be easier than setting up a local host machine.
+* The GitHub actions provided already are prepared for working with an Azure's VM.
+* We won't need to worry as much for security issues as some of them are already provided by Azure.
+
+However, we may encounter some cons:
+* We need to use GitHub secrets to pass some sensible information, which can be a bit difficult as we cannot know if they are set up correctly until we start the deployment.
+* If we run out of credit, we will need to pay the extra usage.
+* Some students need to use Azure's cloud resources for other subjects, so we might need to switch the target VM in the middle of the project if they are running out of credit (although the team has members who won't have this problem, so it may happen only once).
 
 # LLM Decisions ​🤖​
 ## Selection of QWen as LLM for the system.
