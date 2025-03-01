@@ -1,6 +1,6 @@
 # Base project decisions 🚀​
-## Use template to start project
-## Extend previous system ([KiwiQ](https://github.com/Arquisoft/wiq_en2b)).
+
+## Extend previous system ([KiwiQ](https://github.com/Arquisoft/wiq_en2b))
 
 **Date**: 16/02/2025 📅
 
@@ -36,7 +36,25 @@ However, we may encounter some problems:
 
 **Deprecation**: Due to the difficulty to understand certain parts of the project and the possible side effects that modifications could provoke, this decision was deprecated 🚫
 
-## Use template but also part of Know and Win as reference. We have decided this because of the changes that must be made in the questions. Also it seems that Know and Win works a bit slow and it's too much informtion. But we can recycle thing like the user service and more stuff. ✅
+## Create system from scratch, but taking as reference [Know and Win](https://github.com/Arquisoft/wiq_en3b)
+
+**Date**: 25/02/2025
+
+**Status**: Accepted ✅
+
+**Context**: Due to the complexity of extending existing projects, that major changes must be made in several places and that we would need to process too much information to understand some parts, we do not see much benefits on extending an existing project. However, we will take the Know and Win system as a reference as we think that it has been done nicely ℹ️ 
+
+**Decision**: We will start from scratch, but using as a reference the Know and Win system ❗
+
+**Consequences**: The consequences of taking this approach are, as always, a trade-off. We could obtain the following benefits:
+* We will be able to fully understand the system as we develop it.
+* We won't need to focus that much on reading documentation from a previous project, leaving more time to work on our own project.
+* The flow of work may be better as we won't get stuck on some piece of code we do not understand.
+* If we do not know how to do some particular functionality that was implemented in the Know and Win application, we can take a look at how they did it.
+
+However, this decision can also provoke some issues:
+* We will need to code more than if we were extending another system.
+* We will need to add more details to our documentation as we need to show the whole image of the system and not just documenting the extensions/changes made while just mentioning the non-changed part of the system.
 
 # Virtual Machine Decisions ⌨️​
 * Use a Virtual Machine in Azure. ​✅​
