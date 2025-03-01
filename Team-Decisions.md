@@ -38,7 +38,7 @@ However, we may encounter some problems:
 
 ## Create system from scratch, but taking as reference [Know and Win](https://github.com/Arquisoft/wiq_en3b)
 
-**Date**: 25/02/2025
+**Date**: 25/02/2025 📅 
 
 **Status**: Accepted ✅
 
@@ -101,5 +101,42 @@ However, we some cons of this decision are:
 * We may need to pass images to the model and although we have seen that it is possible, we may encounter some problems when implementing it.
 
 # Data Base Decisions 🔭​
-* Use MongoDB as a database (deprecated). ❌​
-* We will use PostgreSQL because the Know and Win team used it and we will extend the project. ​✅​
+## Use PostgreSQL because KiwiQ uses it (side effect of [this](https://github.com/Arquisoft/wichat_en2a/wiki/Team-Decisions#extend-previous-system-kiwiq))
+
+**Date**: 16/02/2025 📅 
+
+**Status**: Deprecated ❌​
+
+**Context**: As we will extend the KiwiQ project, we will adapt our project to work with PostgreSQL ℹ️
+
+**Decision**: We will use PostgreSQL as DBMS ❗
+
+**Consequences**: Due to the nature of PostgreSQL we have some benefits:
+* Using a relational database usually provides better performance than using a NoSQL database.
+* We will have a clear model of how to store the information avoiding non-formatted data to be introduced.
+* The team has experience working with SQL, which will make using this type of database not so difficult.
+
+However, we may need to face the following problems:
+* If some changes are needed in the structure of the database, it will be hard to introduce them while also keeping the data as relational databases are quite rigid.
+
+**Deprecation**: As we will no longer use KiwiQ as a starting point and we will base our project a system that uses another approach, we have deprecated this decision 🚫
+
+## Use MongoDB as a database
+
+**Date**: <del>18/02/2025</del> 25/02/2025 📅 
+
+**Status**: Accepted (Updated) ✅♻️
+
+**Context**: As we will <del>extend</del> use as reference the Know and Win project, we will adapt our project to work with MongoDB ℹ️
+
+**Decision**: We will use MongoDB for the system ❗ 
+
+**Consequences**: This decision is quite a change in our approach, and with it, we may find the following benefits:
+* As our initial intention is to use mainly NodeJS, it makes sense to use a NoSQL database (concretely MongoDB) as it is the most common approach.
+* This approach provides greater flexibility for the structure of the database and it also provides benefits in the scope of scalability.
+* We won't need as much technical knowledge as if we were to use an relational database.
+
+However, we should take into account the following possible problems:
+* The team has not worked as much with NoSQL databases as it has with relational ones, so we might need to learn as we do.
+* As NoSQL are quite flexible we will need to carefully treat the data that we want to introduce.
+* NoSQL databases can provide less performance than relational databases.
