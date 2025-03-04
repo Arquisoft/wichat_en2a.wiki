@@ -140,3 +140,40 @@ However, we should take into account the following possible problems:
 * The team has not worked as much with NoSQL databases as it has with relational ones, so we might need to learn as we do.
 * As NoSQL are quite flexible we will need to carefully treat the data that we want to introduce.
 * NoSQL databases can provide less performance than relational databases.
+
+
+# Question decisions ❓​
+## Use other questions' correct answers as incorrect for others
+
+**Date**: 25/02/2025 📅 
+
+**Status**: Deprecated ❌​
+
+**Context**: We want to take the correct answers from other questions and mark them as incorrect for others.
+
+**Decision**: We will use the LLM service instead of other questions. ❗ 
+
+**Advantages**: We may find different benefits:
+* We only have to fill the data base once and the access it. we don't have to generate them.
+
+**Disadvantages**: We have some risks when taking this decision:
+* We might avoid problems in the future if two questions have the same correct answer.
+* This might affect the performance of our project with the different accesses in the database.
+
+## Use the LLM Service for the incorrect questions
+
+**Date**: 04/03/2025 📅
+
+**Status**: Accepted ✅
+
+**Context**: We give the LLM Service another promt with the question and the correct answer to give us some incorrect answers.
+
+**Decision**: We will use the LLM service instead of other questions. ❗ 
+
+**Advantages**: We may find different benefits:
+* This is a more innovative aproach to our project.
+* We ensure that we will have related and **incorrect** answers, avoiding conflicts.
+
+**Disadvantages**: We have some risks when taking this decision:
+* This may be a harder approach to implement.
+* Difficulty when creating an appropiate and exact promt.
