@@ -177,3 +177,8 @@ However, we should take into account the following possible problems:
 **Disadvantages**: We have some risks when taking this decision:
 * This may be a harder approach to implement.
 * Difficulty when creating an appropiate and exact promt.
+
+## When do we load the questions?
+
+**Date:** 11/03/2025 📅
+
