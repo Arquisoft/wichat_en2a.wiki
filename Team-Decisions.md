@@ -182,3 +182,15 @@ However, we should take into account the following possible problems:
 
 **Date:** 11/03/2025 📅
 
+**Status**: Accepted ✅
+
+**Decision**:When deploying the application, we upload a certain number of questions.
+
+**Advantages**: We may find different benefits:
+* Improved Performance: Fetching a limited number of questions reduces server load and speeds up response times.
+* Reduced Bandwidth Usage: Less data transfer means faster loading times and reduced costs.
+* Better User Experience: Loading smaller data sets improves responsiveness and enhances gameplay fluidity.
+
+**Disadvantages**: We have some risks when taking this decision:
+* Incomplete Data Availability: Users may need additional requests if they need more questions, causing interruptions.
+* Old data: if the app remains deployed for example for a year, the user will only be able to play with old questions.
