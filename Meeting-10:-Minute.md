@@ -16,7 +16,7 @@
 * We gave each other feedback in the different sections + coordinated on how to move fordward.
 * We also received feedback from how our app is going with our teacher.
 
-# Milestones for next week
+# Milestones for next week 🔜​🔜​
 The front end has to have different improvements (see issue [#91 - Fixtures in frontend for second deliverable](https://github.com/Arquisoft/wichat_en2a/issues/91)):
 * Mark the answers selected with red/green in the buttons + disable all buttons.
 * Add maybe 4-5 seconds before going to the next question so the user can read the correct answer.
@@ -29,4 +29,4 @@ The front end has to have different improvements (see issue [#91 - Fixtures in f
 
 We also need to make the game finish after **10 questions**, the maximum score will be 1000 points.
 
-Our project is also in need of the e2e tests.
+Our project is also in need of the e2e tests as well as documenting everything.
