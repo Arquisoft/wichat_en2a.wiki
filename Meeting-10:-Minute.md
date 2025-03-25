@@ -30,3 +30,5 @@ The front end has to have different improvements (see issue [#91 - Fixtures in f
 We also need to make the game finish after **10 questions**, the maximum score will be 1000 points.
 
 Our project is also in need of the e2e tests as well as documenting everything.
+
+Sergio was having some issues with the tests of webapp service, so Omar and Ana helped him because they did the original frontend.
