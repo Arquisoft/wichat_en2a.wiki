@@ -15,6 +15,7 @@
 * We closed the self reports from a few weeks ago.
 * We gave each other feedback in the different sections + coordinated on how to move fordward.
 * We also received feedback from how our app is going with our teacher.
+* Sergio was having some issues with the tests of webapp service, so Omar and Ana helped him because they did the original frontend.
 
 # Milestones for next week 🔜​🔜​
 The front end has to have different improvements (see issue [#91 - Fixtures in frontend for second deliverable](https://github.com/Arquisoft/wichat_en2a/issues/91)):
@@ -30,5 +31,3 @@ The front end has to have different improvements (see issue [#91 - Fixtures in f
 We also need to make the game finish after **10 questions**, the maximum score will be 1000 points.
 
 Our project is also in need of the e2e tests as well as documenting everything.
-
-Sergio was having some issues with the tests of webapp service, so Omar and Ana helped him because they did the original frontend.
