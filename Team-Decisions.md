@@ -61,7 +61,7 @@ However, this decision can also provoke some issues:
 
 **Date**: 04/02/2025 📅 
 
-**Status**: Accepted ✅​
+**Status**: Succeded ✅​
 
 **Context**: To deploy our application we need a machine that will host it. We think that using a cloud provider is better than having a local machine. Also, we have access to $100 for cloud resources as students in Azure ℹ️ 
 
@@ -78,6 +78,25 @@ However, we may encounter some cons:
 * We need to use GitHub secrets to pass some sensible information, which can be a bit difficult as we cannot know if they are set up correctly until we start the deployment.
 * If we run out of credit, we will need to pay the extra usage.
 * Some students need to use Azure's cloud resources for other subjects, so we might need to switch the target VM in the middle of the project if they are running out of credit (although the team has members who won't have this problem, so it may happen only once).
+
+## Use a Virtual Machine in Oracle to deploy the system ​
+
+**Date**: 11/03/2025 📅 
+
+**Status**: Deprecated ❌​
+
+**Context**: Azure consumed too quickly the available budget ℹ️ 
+
+**Decision**: We will deploy our system in Oracle❗ 
+
+**Consequences**: This decision, according to our context, may have the following benefits:
+* We will have a virtual machine available at all times as it is free to use.
+* The setup procedure as well as the deployment should be quite similar to the procedure in Azure.
+
+However, we may encounter some cons:
+* The VM is quite worse than the ones we could setup in Azure with the education license.
+* It is not so easy to access them as they are highly available due to high demand.
+
 
 # LLM Decisions ​🤖​
 ## Selection of QWen as LLM for the system.
