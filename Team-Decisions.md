@@ -61,7 +61,7 @@ However, this decision can also provoke some issues:
 
 **Date**: 04/02/2025 📅 
 
-**Status**: Succeded ✅​
+**Status**: Deprecated ❌​
 
 **Context**: To deploy our application we need a machine that will host it. We think that using a cloud provider is better than having a local machine. Also, we have access to $100 for cloud resources as students in Azure ℹ️ 
 
@@ -83,7 +83,7 @@ However, we may encounter some cons:
 
 **Date**: 11/03/2025 📅 
 
-**Status**: Deprecated ❌​
+**Status**: Accepted✅​​
 
 **Context**: Azure consumed too quickly the available budget ℹ️ 
 
