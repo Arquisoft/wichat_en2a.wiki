@@ -103,7 +103,7 @@ However, we may encounter some cons:
 
 **Date**: 16/02/2025 ​📅
 
-**Status**: Accepted ✅​
+**Status**: Deprecated ❌ ​
 
 **Context**: One of the new requiremnts is to implement some mechanism that uses an LLM to provide clues to the user ℹ️
 
@@ -118,6 +118,28 @@ However, we may encounter some cons:
 However, we some cons of this decision are:
 * We could have used other models like Gemini or DeepSeek that may provide better results as they are more powerful.
 * We may need to pass images to the model and although we have seen that it is possible, we may encounter some problems when implementing it.
+
+## Selection of several models as LLMs for the system.
+
+**Date**: 01/04/2025 ​📅
+
+**Status**: Accepted ✅​
+
+**Context**: We have had several issues with the LLM ℹ️
+
+**Decision**: We have decided to not only use QWen, but also Mistral and Gemini❗
+
+**Consequences**: This decision was driven by some issues arisen on the weekend before a delivery and the need for a more performant model.
+In some more detail, the benefits of this decision are:
+* The use of QWen and Mistral (interchangeables in case of failure) will provide a more robust system when loading the incorrect answers.
+* The use of Gemini in the conversational chat will provide better results as it is clearly more performant than the others.
+
+However, we some cons of this decision are:
+* We may not be eligible for the Empathy contest. But as we are struggling with some parts this has become a less important issue.
+* We need to handle several models within the same system, which requires a bit more knowledge about different ways to communicate with them.
+
+>[!NOTE]
+> The decision to use Gemini was taken a few days before, but we have decided to provide the description as a package as it makes more sense for us.
 
 # Data Base Decisions 🔭​
 ## Use PostgreSQL because KiwiQ uses it (side effect of [this](https://github.com/Arquisoft/wichat_en2a/wiki/Team-Decisions#extend-previous-system-kiwiq))
