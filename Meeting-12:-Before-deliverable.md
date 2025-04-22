@@ -14,7 +14,7 @@
  - Load tests
  - Admin page
  - Change the generation of questions so they are not generated just when the users click on play
- - Edit profile pic
+ - Edit user and add profile picture
  - Finish leaderboard and scores
  - Monitoring (maybe optional?)
  - Update API documentation
