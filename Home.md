@@ -12,6 +12,7 @@
 * ## Meeting [no. 9](https://github.com/Arquisoft/wichat_en2a/wiki/Meeting-09:-Minute) - 18/03/2025
 * ## Meeting [no. 10](https://github.com/Arquisoft/wichat_en2a/wiki/Meeting-10:-Minute) - 25/03/2025
 * ## Meeting [no. 11](https://github.com/Arquisoft/wichat_en2a/wiki/Meeting-11:-Minute) - 08/04/2025
+* ## Meeting [no. 12](https://github.com/Arquisoft/wichat_en2a/wiki/Meeting-12:-Before-deliverable) - 22/04/2025
 
 # Virtual Meetings 🖥️​
 * ## Meeting [no. 4](https://github.com/Arquisoft/wichat_en2a/wiki/Meeting-04:-Minute) - 16/02/2025
