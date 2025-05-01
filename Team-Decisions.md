@@ -223,7 +223,7 @@ However, we should take into account the following possible problems:
 
 **Date:** 11/03/2025 📅
 
-**Status**: Accepted ✅
+**Status**: Deprecated ❌​
 
 **Decision**:When deploying the application, we upload a certain number of questions.
 
@@ -235,3 +235,20 @@ However, we should take into account the following possible problems:
 **Disadvantages**: We have some risks when taking this decision:
 * Incomplete Data Availability: Users may need additional requests if they need more questions, causing interruptions.
 * Old data: if the app remains deployed for example for a year, the user will only be able to play with old questions.
+
+## Loading out of usage hours
+
+**Date:** 22/04/2025 📅
+
+**Status**: Accepted ✅
+
+**Context**: The generation of questions was been performed on the home page, then right before the game started. This was acting as a bottleneck​ ℹ️ 
+
+**Decision**: We generate 100 questions per category right when the app is started. Then, each time a user gets a question, we launch a request that is not awaited to add more questions to the collection of that category until 200 questions of that category are available. Finally we remove all questions an load 100 more per category at 1 AM ❗ 
+
+**Advantages**: We may find different benefits:
+* Improved Performance and UX: The users won't be affected by question fetching unless they are playing at 1AM and the game won't need much time to load.
+* Responsibility separated: An independent service is now in charge of this part. This aligns a bit more our project with SOLID principles.
+
+**Disadvantages**: We have some risks when taking this decision:
+* Errors when fetching: If the questions are not loaded for some reason, they will need to be loaded when playing the game, which is not optimal. However we will still be slowly filling the bank of questions as stated in the **Decision** part.
