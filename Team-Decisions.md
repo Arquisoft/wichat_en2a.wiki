@@ -252,3 +252,18 @@ However, we should take into account the following possible problems:
 
 **Disadvantages**: We have some risks when taking this decision:
 * Errors when fetching: If the questions are not loaded for some reason, they will need to be loaded when playing the game, which is not optimal. However we will still be slowly filling the bank of questions as stated in the **Decision** part.
+
+## How should we use the Gateway 🌉
+**Date:** 04/03/2025 📅
+
+**Status**: Accepted ✅
+
+**Decision**: We will use the endpoints of the Gateway to bridge the frontend (Webapp) with the backend and to handle the communication between services.
+
+**Advantages**: This will provide some importante benefits, for example:
+* Centralized Routing: Manages and directs traffic to microservices, improving scalability (see the quality requirements part).
+* Enhanced Security: Acts as a security layer for authentication and logging.
+* Simplified Client Access Experience: Provides a unified API endpoint, making client-side development easier.
+
+**Disadvantages**:
+The biggest downside could be that if the gateway service fails, our whole app fails. And this will also make the app harder to mantain.
